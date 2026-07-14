@@ -1,0 +1,12 @@
+streamlit==1.38.0
+transformers==4.44.2
+torch==2.4.1
+sentencepiece==0.2.0
+spacy==3.7.6
+yake==0.4.8
+vaderSentiment==3.3.2
+newspaper3k==0.2.8
+lxml_html_clean==0.1.1
+nltk==3.9.1
+anthropic==0.34.2
+python-dotenv==1.0.1
